@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Shell
+    x:Class="Cortis.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Cortis"
+    Shell.FlyoutBehavior="Disabled">
+
+    <TabBar>
+
+        <ShellContent
+            Title="홈"
+            Route="HomePage"
+            ContentTemplate="{DataTemplate local:HomePage}" />
+
+        <ShellContent
+            Title="마이"
+            Route="MyPage"
+            ContentTemplate="{DataTemplate local:MyPage}" />
+
+    </TabBar>
+
+</Shell>

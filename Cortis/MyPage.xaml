@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    x:Class="Cortis.MyPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="마이"
+    BackgroundColor="#F4F7FB">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Label Text="마이"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   TextColor="#172033" />
+
+            <Label Text="나의 학습 기록을 확인할 수 있습니다."
+                   FontSize="14"
+                   TextColor="#64748B" />
+
+            <Border BackgroundColor="White"
+                    Stroke="#DCE4EF"
+                    Padding="20">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="20" />
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="18">
+
+                    <Label Text="전체 학습 현황"
+                           FontSize="21"
+                           FontAttributes="Bold"
+                           TextColor="#172033" />
+
+                    <Grid ColumnDefinitions="*,*,*"
+                          ColumnSpacing="8">
+
+                        <VerticalStackLayout
+                            Grid.Column="0"
+                            BackgroundColor="#F8FAFC"
+                            Padding="10,15"
+                            Spacing="5">
+
+                            <Label x:Name="TotalSessionLabel"
+                                   Text="0"
+                                   FontSize="24"
+                                   TextColor="#2563EB"
+                                   HorizontalTextAlignment="Center" />
+
+                            <Label Text="총 실습"
+                                   FontSize="12"
+                                   TextColor="#64748B"
+                                   HorizontalTextAlignment="Center" />
+
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout
+                            Grid.Column="1"
+                            BackgroundColor="#F8FAFC"
+                            Padding="10,15"
+                            Spacing="5">
+
+                            <Label x:Name="TotalSolvedLabel"
+                                   Text="0"
+                                   FontSize="24"
+                                   TextColor="#16A34A"
+                                   HorizontalTextAlignment="Center" />
+
+                            <Label Text="문제 해결"
+                                   FontSize="12"
+                                   TextColor="#64748B"
+                                   HorizontalTextAlignment="Center" />
+
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout
+                            Grid.Column="2"
+                            BackgroundColor="#F8FAFC"
+                            Padding="10,15"
+                            Spacing="5">
+
+                            <Label x:Name="TotalWrongLabel"
+                                   Text="0"
+                                   FontSize="24"
+                                   TextColor="#DC2626"
+                                   HorizontalTextAlignment="Center" />
+
+                            <Label Text="총 오답"
+                                   FontSize="12"
+                                   TextColor="#64748B"
+                                   HorizontalTextAlignment="Center" />
+
+                        </VerticalStackLayout>
+
+                    </Grid>
+
+                </VerticalStackLayout>
+            </Border>
+
+            <Border BackgroundColor="White"
+                    Stroke="#DCE4EF"
+                    Padding="20">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="20" />
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Label Text="날짜별 학습 기록"
+                           FontSize="21"
+                           FontAttributes="Bold"
+                           TextColor="#172033" />
+
+                    <VerticalStackLayout
+                        x:Name="HistoryLayout"
+                        Spacing="10" />
+                    
+
+                </VerticalStackLayout>
+
+            </Border>
+
+            <Label
+    Text="내 계정"
+    FontSize="21"
+    FontAttributes="Bold"
+    TextColor="#172033" />
+
+            <Label
+    x:Name="AccountEmailLabel"
+    FontSize="16"
+    TextColor="#2563EB" />
+
+            <Button
+    Text="로그아웃"
+    Clicked="OnLogoutClicked"
+    BackgroundColor="#FEE2E2"
+    TextColor="#DC2626"
+    CornerRadius="14"
+    HeightRequest="50" />
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

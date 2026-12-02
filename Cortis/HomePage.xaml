@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    x:Class="Cortis.HomePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="홈"
+    BackgroundColor="#F4F7FB">
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="22"
+            Spacing="20">
+
+            <!-- 앱 제목 -->
+            <VerticalStackLayout Spacing="5">
+
+                <Label
+                    Text="의료기기 오류 대응 학습"
+                    FontSize="27"
+                    FontAttributes="Bold"
+                    TextColor="#172033" />
+
+                <Label
+                    Text="오류 상황을 확인하고 올바른 조치를 학습해보세요."
+                    FontSize="14"
+                    TextColor="#64748B" />
+
+            </VerticalStackLayout>
+
+
+            <!-- 오늘의 학습 현황 -->
+            <Border
+                BackgroundColor="White"
+                Stroke="#DCE4EF"
+                StrokeThickness="1"
+                Padding="20">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="20" />
+                </Border.StrokeShape>
+
+
+                <VerticalStackLayout Spacing="18">
+
+
+                    <!-- 제목 + 상태 -->
+                    <Grid ColumnDefinitions="*,Auto">
+
+                        <VerticalStackLayout Spacing="3">
+
+                            <Label
+                                Text="오늘의 학습 현황 Test"
+                                FontSize="21"
+                                FontAttributes="Bold"
+                                TextColor="#172033" />
+
+                            <!-- 날짜 -->
+                            <Label
+                                x:Name="DateLabel"
+                                Text="날짜"
+                                FontSize="13"
+                                TextColor="#64748B" />
+
+                        </VerticalStackLayout>
+
+
+                        <!-- 학습 상태 박스 -->
+                        <Border
+                            x:Name="StatusBorder"
+                            Grid.Column="1"
+                            BackgroundColor="#EEF2FF"
+                            StrokeThickness="0"
+                            Padding="12,7">
+
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="14" />
+                            </Border.StrokeShape>
+
+                            <Label
+                                x:Name="StatusLabel"
+                                Text="학습 전"
+                                FontSize="13"
+                                FontAttributes="Bold"
+                                TextColor="#2563EB"
+                                HorizontalTextAlignment="Center"
+                                VerticalTextAlignment="Center" />
+
+                        </Border>
+
+                    </Grid>
+
+
+                    <!-- 오늘 목표 -->
+                    <Grid ColumnDefinitions="*,Auto">
+
+                        <Label
+                            Text="오늘 목표"
+                            FontSize="14"
+                            FontAttributes="Bold"
+                            TextColor="#526176" />
+
+                        <Label
+                            x:Name="ProgressTextLabel"
+                            Grid.Column="1"
+                            Text="0 / 3 문제"
+                            FontSize="14"
+                            FontAttributes="Bold"
+                            TextColor="#2563EB" />
+
+                    </Grid>
+
+
+                    <!-- 진행바 -->
+                    <ProgressBar
+                        x:Name="TodayProgressBar"
+                        Progress="0"
+                        HeightRequest="8"
+                        ProgressColor="#16A34A"
+                        BackgroundColor="#E2E8F0" />
+
+
+                    <!-- 학습 통계 -->
+                    <Grid
+                        ColumnDefinitions="*,*,*"
+                        ColumnSpacing="8">
+
+
+                        <!-- 완료 실습 -->
+                        <Border
+                            Grid.Column="0"
+                            BackgroundColor="#F8FAFC"
+                            StrokeThickness="0"
+                            Padding="10,14">
+
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="15" />
+                            </Border.StrokeShape>
+
+                            <VerticalStackLayout
+                                HorizontalOptions="Center"
+                                Spacing="4">
+
+                                <Label
+                                    x:Name="SessionCountLabel"
+                                    Text="0"
+                                    FontSize="23"
+                                    FontAttributes="Bold"
+                                    TextColor="#2563EB"
+                                    HorizontalTextAlignment="Center" />
+
+                                <Label
+                                    Text="완료 실습"
+                                    FontSize="12"
+                                    TextColor="#64748B"
+                                    HorizontalTextAlignment="Center" />
+
+                            </VerticalStackLayout>
+
+                        </Border>
+
+
+                        <!-- 문제 해결 -->
+                        <Border
+                            Grid.Column="1"
+                            BackgroundColor="#F8FAFC"
+                            StrokeThickness="0"
+                            Padding="10,14">
+
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="15" />
+                            </Border.StrokeShape>
+
+                            <VerticalStackLayout
+                                HorizontalOptions="Center"
+                                Spacing="4">
+
+                                <Label
+                                    x:Name="SolvedCountLabel"
+                                    Text="0"
+                                    FontSize="23"
+                                    FontAttributes="Bold"
+                                    TextColor="#16A34A"
+                                    HorizontalTextAlignment="Center" />
+
+                                <Label
+                                    Text="문제 해결"
+                                    FontSize="12"
+                                    TextColor="#64748B"
+                                    HorizontalTextAlignment="Center" />
+
+                            </VerticalStackLayout>
+
+                        </Border>
+
+
+                        <!-- 오답 -->
+                        <Border
+                            Grid.Column="2"
+                            BackgroundColor="#F8FAFC"
+                            StrokeThickness="0"
+                            Padding="10,14">
+
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="15" />
+                            </Border.StrokeShape>
+
+                            <VerticalStackLayout
+                                HorizontalOptions="Center"
+                                Spacing="4">
+
+                                <Label
+                                    x:Name="WrongCountLabel"
+                                    Text="0"
+                                    FontSize="23"
+                                    FontAttributes="Bold"
+                                    TextColor="#DC2626"
+                                    HorizontalTextAlignment="Center" />
+
+                                <Label
+                                    Text="오답"
+                                    FontSize="12"
+                                    TextColor="#64748B"
+                                    HorizontalTextAlignment="Center" />
+
+                            </VerticalStackLayout>
+
+                        </Border>
+
+                    </Grid>
+
+                </VerticalStackLayout>
+
+            </Border>
+
+
+            <!-- 오늘의 실습 -->
+            <Border
+                BackgroundColor="White"
+                Stroke="#DCE4EF"
+                StrokeThickness="1"
+                Padding="20">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="20" />
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="14">
+
+                    <Label
+                        Text="오늘의 실습"
+                        FontSize="21"
+                        FontAttributes="Bold"
+                        TextColor="#172033" />
+
+                    <Label
+                        Text="의료기기 오류 상황 3문제를 해결합니다."
+                        FontSize="15"
+                        TextColor="#526176" />
+
+
+                    <Grid
+                        ColumnDefinitions="55,*"
+                        ColumnSpacing="12">
+
+                        <Border
+                            WidthRequest="50"
+                            HeightRequest="50"
+                            BackgroundColor="#FEE2E2"
+                            StrokeThickness="0">
+
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="14" />
+                            </Border.StrokeShape>
+
+                            <Label
+                                Text="!"
+                                FontSize="27"
+                                FontAttributes="Bold"
+                                TextColor="#DC2626"
+                                HorizontalOptions="Center"
+                                VerticalOptions="Center" />
+
+                        </Border>
+
+
+                        <VerticalStackLayout
+                            Grid.Column="1"
+                            VerticalOptions="Center"
+                            Spacing="3">
+
+                            <Label
+                                Text="오류 상황 대응 훈련"
+                                FontSize="16"
+                                FontAttributes="Bold"
+                                TextColor="#172033" />
+
+                            <Label
+                                Text="오류 상황을 확인하고 올바른 오류를 선택하세요."
+                                FontSize="13"
+                                TextColor="#64748B" />
+
+                        </VerticalStackLayout>
+
+                    </Grid>
+
+
+                    <!-- 실습 시작 -->
+                    <Button
+                        Text="실습 시작"
+                        Clicked="OnStartPracticeClicked"
+                        HeightRequest="58"
+                        BackgroundColor="#2563EB"
+                        TextColor="White"
+                        FontSize="18"
+                        FontAttributes="Bold"
+                        CornerRadius="16" />
+
+                </VerticalStackLayout>
+
+            </Border>
+
+
+            <Label
+                Text="반복 실습을 통해 의료기기 오류 대응 과정을 익힐 수 있습니다."
+                FontSize="12"
+                TextColor="#94A3B8"
+                HorizontalTextAlignment="Center"
+                Margin="0,5,0,20" />
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
