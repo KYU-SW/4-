@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    x:Class="Cortis.GuidePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="가이드"
+    BackgroundColor="#F4F7FB">
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="22"
+            Spacing="18">
+
+            <Label
+                Text="의료기기 사용 가이드"
+                FontSize="27"
+                FontAttributes="Bold"
+                TextColor="#172033" />
+
+            <Label
+                Text="의료기기별 오류 상황과 올바른 대응 방법을 학습하세요."
+                FontSize="14"
+                TextColor="#64748B" />
+
+            <!-- 의료기기 및 오류 선택 -->
+            <Border
+                BackgroundColor="White"
+                Stroke="#DCE4EF"
+                Padding="18">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="18" />
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="12">
+
+                    <Label
+                        Text="의료기기 선택"
+                        FontAttributes="Bold"
+                        TextColor="#334155" />
+
+                    <Picker
+                        x:Name="DevicePicker"
+                        Title="의료기기를 선택하세요"
+                        TextColor="#172033"
+                        TitleColor="#64748B"
+                        BackgroundColor="#F8FAFC"
+                        SelectedIndexChanged="OnDeviceChanged" />
+
+                    <Label
+                        Text="오류 유형 선택"
+                        FontAttributes="Bold"
+                        TextColor="#334155" />
+
+                    <Picker
+                        x:Name="ErrorPicker"
+                        Title="오류를 선택하세요"
+                        TextColor="#172033"
+                        TitleColor="#64748B"
+                        BackgroundColor="#F8FAFC"
+                        SelectedIndexChanged="OnErrorChanged" />
+
+                </VerticalStackLayout>
+
+            </Border>
+
+            <!-- 불러오기 상태 -->
+            <Label
+                x:Name="GuideStatusLabel"
+                FontSize="14"
+                TextColor="#64748B"
+                HorizontalTextAlignment="Center" />
+
+            <!-- 의료기기 사진 -->
+            <Border
+                BackgroundColor="White"
+                Stroke="#DCE4EF"
+                HeightRequest="210"
+                Padding="12">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="18" />
+                </Border.StrokeShape>
+
+                <Image
+                    x:Name="GuideDeviceImage"
+                    Aspect="AspectFit" />
+
+            </Border>
+
+            <!-- 사용 가이드 내용 -->
+            <Border
+                BackgroundColor="White"
+                Stroke="#DCE4EF"
+                Padding="20">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="18" />
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Label
+                        Text="오류 대응 사용 가이드"
+                        FontSize="21"
+                        FontAttributes="Bold"
+                        TextColor="#2563EB" />
+
+                    <Label
+                        x:Name="GuideTitleLabel"
+                        FontSize="18"
+                        FontAttributes="Bold"
+                        TextColor="#172033" />
+
+                    <BoxView
+                        HeightRequest="1"
+                        Color="#E2E8F0" />
+
+                    <Label
+                        x:Name="GuideTextLabel"
+                        FontSize="15"
+                        LineHeight="1.4"
+                        TextColor="#334155" />
+
+                </VerticalStackLayout>
+
+            </Border>
+
+            <!-- 교육용 안내 -->
+            <Border
+                BackgroundColor="#FFF7ED"
+                Stroke="#FED7AA"
+                Padding="15">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="14" />
+                </Border.StrokeShape>
+
+                <Label
+                    Text="본 가이드는 교육용입니다. 실제 의료기기 사용 시 제조사 사용설명서와 의료기관의 안전 절차를 우선해야 합니다."
+                    FontSize="13"
+                    TextColor="#9A3412" />
+
+            </Border>
+
+            <Button
+                Text="가이드 새로고침"
+                Clicked="OnRefreshClicked"
+                BackgroundColor="#2563EB"
+                TextColor="White"
+                CornerRadius="14"
+                HeightRequest="50" />
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>

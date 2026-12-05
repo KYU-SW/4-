@@ -15,6 +15,11 @@
             ContentTemplate="{DataTemplate local:HomePage}" />
 
         <ShellContent
+            Title="가이드"
+            Route="GuidePage"
+            ContentTemplate="{DataTemplate local:GuidePage}" />
+
+        <ShellContent
             Title="마이"
             Route="MyPage"
             ContentTemplate="{DataTemplate local:MyPage}" />
