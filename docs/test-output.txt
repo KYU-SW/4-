@@ -1,0 +1,13 @@
+test_answer_leak (test_content.ContentTests.test_answer_leak) ... ok
+test_dataset (test_content.ContentTests.test_dataset) ... ok
+test_duplicate_answer (test_content.ContentTests.test_duplicate_answer) ... ok
+test_missing_device (test_content.ContentTests.test_missing_device) ... ok
+test_missing_guide_section (test_content.ContentTests.test_missing_guide_section) ... ok
+test_missing_solution (test_content.ContentTests.test_missing_solution) ... ok
+test_same_device_options (test_content.ContentTests.test_same_device_options) ... ok
+test_total (test_content.ContentTests.test_total) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

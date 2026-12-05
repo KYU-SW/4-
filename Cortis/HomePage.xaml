@@ -23,7 +23,7 @@
                     TextColor="#172033" />
 
                 <Label
-                    Text="오류 상황을 확인하고 올바른 조치를 학습해보세요."
+                    Text="의료기기 관련 전공 학생을 위한 모의 실습입니다. 5종 기기의 오류 원인과 안전한 대응 절차를 하루 3문제씩 학습하세요."
                     FontSize="14"
                     TextColor="#64748B" />
 
@@ -51,7 +51,7 @@
                         <VerticalStackLayout Spacing="3">
 
                             <Label
-                                Text="오늘의 학습 현황 Test"
+                                Text="오늘의 학습 현황"
                                 FontSize="21"
                                 FontAttributes="Bold"
                                 TextColor="#172033" />
