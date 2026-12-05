@@ -24,3 +24,21 @@
 | T13 | APK 설치 후 최초 실행 | 새 설치에서 정상 실행 | 미실시 |
 
 실제 수행일, 시험자, 기기/OS, 커밋 SHA, 결과(PASS/FAIL), 증거 경로를 기록한다. 개인 이메일과 UID는 캡처에서 가린다. 실제로 확인되지 않은 항목을 PASS로 변경하지 않는다.
+## 최종 빌드 및 배포 검증 결과
+
+| 검증 항목 | 결과 |
+|---|---|
+| Android Debug 빌드 | 성공 (오류 0개, 경고 2개) |
+| 문항 데이터 자동 검사 | 8/8 PASS |
+| GitHub Actions Content Tests | SUCCESS |
+| GitHub Actions Android Build | SUCCESS |
+| Signed APK 생성 | 성공 |
+| GitHub Releases 배포 | 성공 |
+| APK 파일 크기 | 약 15.8 MiB |
+
+### 검증 증빙 자료
+
+- 자동 빌드 및 테스트: https://github.com/KYU-SW/4-/actions/runs/47492072527
+- APK 배포: https://github.com/KYU-SW/4-/releases/latest
+
+실제 확인된 빌드 및 자동 검사 결과를 기록하였다. 최신 배포본의 전체 기능 검증 및 학습 효과 평가는 별도로 진행한다.
